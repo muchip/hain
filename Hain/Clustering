@@ -1,0 +1,34 @@
+// This file is part of the Hain package.
+//
+// Copyright (c) 2026, Michael Multerer
+//
+// All rights reserved.
+//
+// This source code is subject to the GNU Affero General Public License v3.0
+// license and without any warranty, see <https://github.com/muchip/hain>
+// for further information.
+//
+#ifndef HAIN_CLUSTERING_MODULE_
+#define HAIN_CLUSTERING_MODULE_
+
+/**
+ *  \ingroup Modules
+ *  \defgroup Clustering Clustering
+ *  \brief The Clustering module collects all the functionality for creating a
+ *         cluster tree associated to an input data set
+ *
+ **/
+
+#include "src/util/Macros.h"
+#include "src/util/Metric.h"
+//
+#include "src/util/ForwardDeclarations.h"
+#include "src/util/Yggdrasil.h"
+//
+#include "src/Clustering/ClusterTreeSplitter.h"
+#include "src/Clustering/ClusterTreeStealer.h"
+#include "src/Clustering/ClusterTreeBase.h"
+#include "src/Clustering/ClusterTreeInitializer_ClusterTree.h"
+#include "src/Clustering/ClusterTree.h"
+
+#endif
