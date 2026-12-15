@@ -57,5 +57,5 @@ struct ClusterTree : public ClusterTreeBase<ClusterTree> {
   }
 };
 
-}  // namespace FMCA
+}  // namespace Hain
 #endif

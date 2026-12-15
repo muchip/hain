@@ -30,7 +30,7 @@ HAIN_BUILD_TESTS = "OFF"
 [tool.cibuildwheel]
 build-verbosity = 1
 skip = ["*-musllinux_*", "*_i686", "*-win32", "*t-*"]   # no musl, 32-bit, free-threaded
-test-command = "python -c \"import HAIN\""
+test-command = "python -c \"import hain\""
 build-frontend = "build"
 
 [tool.cibuildwheel.linux]
